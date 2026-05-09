@@ -1,0 +1,285 @@
+
+export type Language = 'en' | 'zh' | 'ja' | 'ko' | 'la';
+
+export const TRANSLATIONS = {
+  en: {
+    journal: "Journal",
+    insights: "Insights",
+    community: "Community",
+    profile: "Profile",
+    newEntry: "New Entry",
+    journey: "Your Emotional Journey",
+    reviewing: "Reviewing",
+    topEmotion: "Top Emotion",
+    habitStreak: "Habit Streak",
+    focusArea: "Focus Area",
+    howFeeling: "How are you feeling?",
+    addNutrients: "Add some nutrients",
+    captureMoment: "Capture Moment",
+    gardenTitle: "Emotion Garden",
+    generativeGarden: "Generative Garden",
+    low: "Low",
+    normal: "Normal",
+    high: "High",
+    logged: "Logged",
+    times: "times",
+    days: "Days",
+    onFire: "You're on fire! 🔥",
+    resilience: "Emotional Resilience",
+    quote: "The soul always knows what to do to heal itself.",
+    insightHeader: "Coach Insight",
+    gardenGuide: "Positive emotions bloom flowers, while negative ones droop. Nutrients (habits) brighten the colors.",
+    coach: {
+      defaultPreventive: "Start recording your first day, and I'll provide tips tomorrow.",
+      stressedPreventive: "You felt tight yesterday. Suggest reducing 20% of tasks today and a 10min meditation.",
+      joyfulPreventive: "Great state yesterday! Keep this rhythm and don't let chores dilute your momentum.",
+      stablePreventive: "Status stable. Try a small challenge today, like smiling at a stranger.",
+      formulaFound: "Your formula: When you stick to {habit}, happiness probability increases by {percent}%.",
+      formulaScanning: "Observing... Log more habits to reveal your happiness code."
+    },
+    feedbacks: [
+      "5-4-3-2-1 Grounding: Find 5 things you see, 4 you touch, 3 you hear...",
+      "Box Breathing: Inhale 4s, Hold 4s, Exhale 4s, Hold 4s",
+      "Body Scan: Feel relaxation from your toes to your head",
+      "Butterfly Hug: Cross hands, pat shoulders, breathe deep",
+      "Feeling pressured? Write down 3 tiny joys from today",
+      "Take a sip of warm water, feel it calming your senses",
+      "Stand up and stretch, feel your spine elongating",
+      "4-7-8 Breathing: Inhale 4s, Hold 7s, Exhale 8s"
+    ],
+    emotions: {
+      excited: "Excited", joyful: "Joyful", grateful: "Grateful", energized: "Energized",
+      sensitive: "Sensitive", confused: "Confused", bored: "Bored", stressed: "Stressed",
+      irritated: "Irritated", anxious: "Anxious", hurt: "Hurt", guilty: "Guilty"
+    },
+    habits: {
+      water: "Water", exercise: "Exercise", sleep: "Sleep", read: "Read",
+      meditate: "Meditate", music: "Music", social: "Social", work: "Work",
+      money: "Money", love: "Love", rest: "Rest", energy: "Energy"
+    }
+  },
+  zh: {
+    journal: "日记",
+    insights: "洞察",
+    community: "社区",
+    profile: "个人资料",
+    newEntry: "新纪录",
+    journey: "你的情绪旅程",
+    reviewing: "回顾",
+    topEmotion: "最常出现",
+    habitStreak: "习惯打卡",
+    focusArea: "专注领域",
+    howFeeling: "你现在感觉如何？",
+    addNutrients: "添加一些养料",
+    captureMoment: "记录这一刻",
+    gardenTitle: "情绪花园",
+    generativeGarden: "生成式花园",
+    low: "低",
+    normal: "一般",
+    high: "高",
+    logged: "已记录",
+    times: "次",
+    days: "天",
+    onFire: "状态火热！🔥",
+    resilience: "情绪恢复性",
+    quote: "灵魂总知道如何治愈自己。",
+    insightHeader: "教练建议",
+    gardenGuide: "积极情绪使植物绽放，消极情绪则导致低垂。习惯（养料）越多，色彩越鲜亮。",
+    coach: {
+      defaultPreventive: "开始记录你的第一天，明天我将为你提供建议。",
+      stressedPreventive: "昨天的你有些紧绷。建议减少 20% 的待办事项，并安排一次 10 分钟的静坐。",
+      joyfulPreventive: "昨天的状态非常棒！记得保留这种节奏，别让今天琐事稀释了这种精神动力。",
+      stablePreventive: "状态平稳。今天可以尝试一个小挑战，比如跟陌生人微笑或尝试一种新口味的饮料。",
+      formulaFound: "你的专属幸福配方已显现：每当你坚持【{habit}】时，获得积极情绪的可能性提升了 {percent}%。",
+      formulaScanning: "正在持续观察中... 当你记录更多行为与情绪的关联时，这里将揭示你的快乐密码。"
+    },
+    feedbacks: [
+      "5-4-3-2-1 接地练习：找5个看到的，4个摸到的，3个听到的...",
+      "盒子呼吸法：吸气4秒，屏息4秒，呼气4秒，屏息4秒",
+      "身体扫描：从脚尖开始感受每一寸肌肉的放松",
+      "蝴蝶抱：双手交叉抚摸肩膀，深呼吸",
+      "如果你感到压力，试着写下三件今天最微小的确幸",
+      "喝一杯温水，感受液体流过喉咙的瞬间",
+      "站起来伸个懒腰，感受脊椎的延伸",
+      "4-7-8 呼吸：吸气4，憋气7，呼气8"
+    ],
+    emotions: {
+      excited: "兴奋", joyful: "快乐", grateful: "感恩", energized: "活力",
+      sensitive: "敏感", confused: "困惑", bored: "无聊", stressed: "压力",
+      irritated: "烦躁", anxious: "焦虑", hurt: "受伤", guilty: "内疚"
+    },
+    habits: {
+      water: "喝水", exercise: "运动", sleep: "睡眠", read: "阅读",
+      meditate: "冥想", music: "音乐", social: "社交", work: "工作",
+      money: "理财", love: "亲密", rest: "边界", energy: "阳光"
+    }
+  },
+  ja: {
+    journal: "日記",
+    insights: "インサイト",
+    community: "コミュニティ",
+    profile: "プロフィール",
+    newEntry: "新しい記録",
+    journey: "あなたの感情の旅",
+    reviewing: "振り返り",
+    topEmotion: "主な感情",
+    habitStreak: "習慣ストリーク",
+    focusArea: "フォーカスエリア",
+    howFeeling: "今の気分は？",
+    addNutrients: "栄養を追加する",
+    captureMoment: "今を記録する",
+    gardenTitle: "感情の庭",
+    generativeGarden: "ジェネレーティブ・ガーデン",
+    low: "低",
+    normal: "普通",
+    high: "高",
+    logged: "記録数",
+    times: "回",
+    days: "日",
+    onFire: "絶好調です！🔥",
+    resilience: "感情の回復力",
+    quote: "魂は常に自分を癒す方法を知っています。",
+    insightHeader: "コーチの助言",
+    gardenGuide: "ポジティブな感情は花を咲かせ、ネガティブな感情はうなだれます。習慣（栄養）が多いほど色は鮮やかになります。",
+    coach: {
+      defaultPreventive: "最初の記録を始めましょう。明日アドバイスを提供します。",
+      stressedPreventive: "昨日は少し緊張していたようです。今日はタスクを20%減らし、10分間の瞑想を。 ",
+      joyfulPreventive: "昨日は素晴らしい状態でした！このリズムを維持しましょう。",
+      stablePreventive: "状態は安定しています。今日は新しいことに挑戦してみましょう。",
+      formulaFound: "あなたの幸福の方程式：【{habit}】を続けると、ポジティブな感情になる確率が {percent}% 高まります。",
+      formulaScanning: "観察中... より多くの習慣を記録して、あなたの幸福コードを明らかにしましょう。"
+    },
+    feedbacks: [
+      "5-4-3-2-1 グラウンディング：見えるもの5つ、触れるもの4つ、聞こえるもの3つ...",
+      "ボックス呼吸法：4秒吸って、4秒止めて、4秒吐いて、4秒止める",
+      "ボディスキャン：つま先から頭まで、筋肉の弛緩を感じてください",
+      "バタフライハグ：両手を交差させて肩を叩き、深呼吸をします",
+      "プレッシャーを感じますか？今日の3つの小さな喜びを書き留めてください",
+      "温かいお水を一口飲んで、喉を通る感覚を味わってください",
+      "立ち上がってストレッチをし、背筋が伸びるのを感じてください",
+      "4-7-8 呼吸法：4秒吸って、7秒止めて、8秒吐く"
+    ],
+    emotions: {
+      excited: "ワクワク", joyful: "嬉しい", grateful: "感謝", energized: "元気",
+      sensitive: "繊細", confused: "混乱", bored: "退屈", stressed: "ストレス",
+      irritated: "イライラ", anxious: "不安", hurt: "傷つき", guilty: "罪悪感"
+    },
+    habits: {
+      water: "水分", exercise: "運動", sleep: "睡眠", read: "読書",
+      meditate: "瞑想", music: "音楽", social: "交流", work: "仕事",
+      money: "貯金", love: "愛", rest: "境界", energy: "日光"
+    }
+  },
+  ko: {
+    journal: "일기",
+    insights: "통찰",
+    community: "커뮤니티",
+    profile: "프로필",
+    newEntry: "새 기록",
+    journey: "당신의 감정 여정",
+    reviewing: "검토 중",
+    topEmotion: "주요 감정",
+    habitStreak: "습관 스트릭",
+    focusArea: "집중 영역",
+    howFeeling: "지금 기분이 어떠신가요?",
+    addNutrients: "영양분 추가",
+    captureMoment: "순간 포착",
+    gardenTitle: "감정의 정원",
+    generativeGarden: "생성형 정원",
+    low: "낮음",
+    normal: "보통",
+    high: "높음",
+    logged: "기록됨",
+    times: "번",
+    days: "일",
+    onFire: "최고예요! 🔥",
+    resilience: "감정적 회복력",
+    quote: "영혼은 항상 자신을 치유하는 법을 압니다.",
+    insightHeader: "코칭 인사이트",
+    gardenGuide: "긍정적인 감정은 꽃을 피우고, 부정적인 감정은 처집니다. 습관(영양분)이 많을수록 색이 선명해집니다.",
+    coach: {
+      defaultPreventive: "첫 기록을 시작하세요. 내일 팁을 드릴게요.",
+      stressedPreventive: "어제는 조금 긴장하셨네요. 오늘은 할 일을 20% 줄이고 10분간 명상을 해보세요.",
+      joyfulPreventive: "어제 상태가 정말 좋았어요! 이 리듬을 유지해 보세요.",
+      stablePreventive: "상태가 안정적입니다. 오늘은 낯선 사람에게 미소 짓는 등 작은 도전을 해보세요.",
+      formulaFound: "당신의 행복 공식: 【{habit}】을(를) 실천할 때 긍정적인 감정을 느낄 확률이 {percent}% 증가합니다.",
+      formulaScanning: "관찰 중... 더 많은 습관을 기록하여 당신의 행복 코드를 찾아보세요."
+    },
+    feedbacks: [
+      "5-4-3-2-1 그라운딩: 보이는 것 5가지, 만져지는 것 4가지, 들리는 것 3가지...",
+      "박스 호흡법: 4초 들이마시고, 4초 멈추고, 4초 내뱉고, 4초 멈춤",
+      "바디 스캔: 발가락부터 머리까지 근육의 이완을 느껴보세요",
+      "나비 포옹법: 양손을 교차해 어깨를 두드리며 심호흡하세요",
+      "압박감을 느끼시나요? 오늘의 작고 소중한 행복 3가지를 적어보세요",
+      "따뜻한 물 한 모금을 마시며 목을 타고 넘어가는 감각을 느껴보세요",
+      "일어나서 기지개를 켜며 척추가 펴지는 것을 느껴보세요",
+      "4-7-8 호흡법: 4초 들이마시고, 7초 멈추고, 8초 내뱉기"
+    ],
+    emotions: {
+      excited: "신남", joyful: "즐거움", grateful: "감사", energized: "활기",
+      sensitive: "민감", confused: "혼란", bored: "지루함", stressed: "스트레스",
+      irritated: "짜증", anxious: "불안", hurt: "상처", guilty: "죄책감"
+    },
+    habits: {
+      water: "물", exercise: "운동", sleep: "수면", read: "독서",
+      meditate: "명상", music: "음악", social: "소셜", work: "업무",
+      money: "금융", love: "사랑", rest: "경계", energy: "햇빛"
+    }
+  },
+  la: {
+    journal: "Ephemeris",
+    insights: "Perspectiva",
+    community: "Communitas",
+    profile: "Descriptio",
+    newEntry: "Nova Adnotatio",
+    journey: "Iter Emotionale Tuum",
+    reviewing: "Recognitio",
+    topEmotion: "Summa Emotio",
+    habitStreak: "Continuatio Habitus",
+    focusArea: "Locus Labore",
+    howFeeling: "Quomodo te habes?",
+    addNutrients: "Adde Alimenta",
+    captureMoment: "Momenta Serva",
+    gardenTitle: "Hortus Mentis",
+    generativeGarden: "Hortus Generativus",
+    low: "Humilis",
+    normal: "Normalis",
+    high: "Altus",
+    logged: "Relatum",
+    times: "vicibus",
+    days: "Dies",
+    onFire: "Ardes! 🔥",
+    resilience: "Resilientia Animi",
+    quote: "Anima semper scit quid sibi medendum sit.",
+    insightHeader: "Consilium Mentis",
+    gardenGuide: "Laetitia flores parit, tristitia ramos flectit. Habitus vitam coloremque dant.",
+    coach: {
+      defaultPreventive: "Incipe adnotare, cras consilia dabo.",
+      stressedPreventive: "Heri pressus eras. Hodie labores minue et meditare.",
+      joyfulPreventive: "Status optimus heri! Hunc rhythmum tene.",
+      stablePreventive: "Status aequus. Hodie aliquid novi tenta.",
+      formulaFound: "Formula tua: Cum {habit} facis, laetitia crescit per {percent}%.",
+      formulaScanning: "Observatio... Plura scribe ut codicem felicitatis invenias."
+    },
+    feedbacks: [
+      "5-4-3-2-1 Fixatio: Inveni 5 quae vides, 4 quae tangis, 3 quae audis...",
+      "Spiritus Quadra: Inspira 4s, Tene 4s, Expira 4s, Tene 4s",
+      "Scrutinium Corporis: Sentis relaxationem a digitis ad caput",
+      "Amplexus Papilionis: Manus traice, umeros tunde, penitus spira",
+      "Pressus sentis? Scribe 3 parva gaudia hodierna",
+      "Bibe aquam tepidam, sentis eam gutture labentem",
+      "Surge et extende te, sentis spinam porrigi",
+      "Spiritus 4-7-8: Inspira 4s, Tene 7s, Expira 8s"
+    ],
+    emotions: {
+      excited: "Excitatus", joyful: "Laetus", grateful: "Gratus", energized: "Alacer",
+      sensitive: "Sensibilis", confused: "Confusus", bored: "Fessus", stressed: "Pressus",
+      irritated: "Iratus", anxious: "Anxius", hurt: "Laesus", guilty: "Reus"
+    },
+    habits: {
+      water: "Aqua", exercise: "Exercitatio", sleep: "Somnus", read: "Lectio",
+      meditate: "Meditatio", music: "Musica", social: "Socialis", work: "Labor",
+      money: "Pecunia", love: "Amor", rest: "Fines", energy: "Lux"
+    }
+  }
+};
